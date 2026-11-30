@@ -21,6 +21,10 @@ B.A.: Earth Science modified with Environmental Studies
 Publications
 ============
 
+Hudak, A; Banerjee, A; Buizert, C; Brook, E; Kalk, M; Davidge, L; Schauer, AJ; Steig, EJ; Brown, N; Kirkpatrick, LR; Manos, JM; Chalif, JI; Osterberg, E; Miranda, MH; Saltzman, E; Yan, Y; Hishamunda, V; Higgins, J; Streit, S (2026). Fidelity and stratigraphy of the Antarctic Allan Hills old ice archive from continuous flow analysis. Climate of the Past, 22(11), 2201–2227. https://doi.org/10.5194/cp-22-2201-2026
+
+
+
 Kirkpatrick, LR; Carter, AJ; Marks-Peterson, J; Shackleton, S; Fudge, TJ (2025). Three-dimensional multitrack electrical conductivity method for interpretation of complex ice core stratigraphy. Journal of Glaciology, 71, e105. https://doi.org/10.1017/jog.2025.10081
 
 
@@ -46,10 +50,6 @@ Manos, J.M.; Shaya, M.; Kirkpatrick, L.R.; Hudak, A.; Stoll, N; Shapero, D.R.; F
 
 
 Kirkpatrick, LR; Chalif, J.; Brandis, D.; Carter, A.; Choi, A.; Davidge, L.; Handley, M.; Hishamunda, V.; Jongebloed, U.; Kalk, M.; Korotkikh, E.; Marks-Peterson, J.; Schauer, A.; Stoll, N.; Tipton, L.; Brook, E.; Aarons, S.; Buizert, C.; Cole-Dai, J.; Higgins, J.; Koffman, B.; Osterberg, E.; Steig, E.; Shackleton, S.; Fudge, TJ (In Prep). Characterization of Complex Basal Layering in an Ancient Allan Hills Ice Core. Climate of the Past.
-
-
-
-Hudak, A; Banerjee, A; Buizert, C; Brook, E; Kalk, M; Davidge, L; Schauer, A; Steig, E; Brown, N; Kirkpatrick, LR; Chalif, J; Osterberg, E; Miranda, M; Saltzman, E; Hishamunda, V; Higgins, J (In Prep). Fidelity and stratigraphy of the Antarctic Allan Hills old ice archive from Continuous Flow Analysis.
 
 
 
