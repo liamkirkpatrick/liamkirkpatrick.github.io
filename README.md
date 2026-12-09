@@ -10,3 +10,20 @@ I started from Dr. Gang He's [quarto academic website template](https://github.c
 
 - Install [Quarto](https://quarto.org/docs/get-started/)
 - (suggested) Install [VS Code](https://code.visualstudio.com/) and [GitHub Copilot](https://github.com/features/copilot) - both have streamlined my workflow and been very useful for this project.
+
+## Refresh the ALHIC2501 sample-planning viewer
+
+Install the pinned StatiCrypt CLI outside the website once (requires Node.js and npm).
+
+```sh
+npm install --prefix "$HOME/.local/share/alhic2501" --ignore-scripts staticrypt@3.5.4
+```
+
+After regenerating the standalone viewer, run these commands from the website root.
+
+```sh
+python3 _scripts/refresh_alhic2501.py
+quarto render
+```
+
+Enter the viewer password at the hidden terminal prompts. To use another source location, pass the external HTML path to the Python command. The command decrypts a temporary copy and compares it byte for byte with the original before replacing `tools/alhic2501/index.html`. Quarto copies the encrypted page to `docs/tools/alhic2501/index.html` for GitHub Pages. Its direct URL path is `/tools/alhic2501/`.

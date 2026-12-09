@@ -4,6 +4,7 @@ project:
   resources:
     - "files/**"
     - CNAME
+    - tools/alhic2501/index.html
 
 # Meta
 description-meta: "Liam Kirkpatrick's Personal Website"
