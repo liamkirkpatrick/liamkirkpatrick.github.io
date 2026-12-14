@@ -16,7 +16,7 @@ VIEWER = (Path.home() / "Desktop/UW/paper3/Allan_Hills_summary/side_projects"
 PAGE = Path("tools/alhic2501/index.html")
 
 
-def refresh(source, password):
+def refresh(source, password, page=PAGE):
     source = source.resolve(strict=True)
     # StatiCrypt copies files with unrecognized (including uppercase) extensions.
     if SITE in source.parents or source.suffix != ".html" or not source.is_file():
@@ -43,7 +43,7 @@ def refresh(source, password):
         if not verified.is_file() or not filecmp.cmp(source, verified, shallow=False):
             raise SystemExit("The decrypted file differs from the source viewer.")
 
-        destination = SITE / PAGE
+        destination = SITE / page
         destination.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.NamedTemporaryFile(dir=destination.parent, delete=False) as staged:
             try:
@@ -54,7 +54,7 @@ def refresh(source, password):
                 os.replace(staged.name, destination)
             finally:
                 Path(staged.name).unlink(missing_ok=True)
-    print(f"Encrypted and verified {PAGE}")
+    print(f"Encrypted and verified {page}")
 
 
 if __name__ == "__main__":
